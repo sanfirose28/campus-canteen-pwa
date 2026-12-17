@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b55">
+  <meta name="description" content="Campus Canteen - order your favourite campus meals.">
+  <title>Campus Canteen</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">🍽️</span><span>Campus<span class="brand-light"> Canteen</span></span></a>
+    <button id="installBtn" class="install-btn" hidden>＋ Install app</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR CAMPUS, YOUR FOOD</p>
+        <h1>Good food.<br><span>Less waiting.</span></h1>
+        <p class="hero-copy">Order your favourites before you reach the canteen.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">🥗</div>
+    </section>
+
+    <section class="section-head">
+      <div><p class="eyebrow">FRESHLY PREPARED</p><h2>Today's menu</h2></div>
+      <span class="open-pill">● Open now</span>
+    </section>
+
+    <div class="filters" id="filters">
+      <button class="filter active" data-category="All">All</button>
+      <button class="filter" data-category="Breakfast">Breakfast</button>
+      <button class="filter" data-category="Meals">Meals</button>
+      <button class="filter" data-category="Snacks">Snacks</button>
+      <button class="filter" data-category="Drinks">Drinks</button>
+    </div>
+
+    <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search for food..." aria-label="Search menu"></label>
+    <section id="menu" class="menu-grid" aria-live="polite"></section>
+
+    <section class="cart-section" id="cartSection">
+      <div class="section-head cart-heading"><div><p class="eyebrow">READY WHEN YOU ARE</p><h2>Your order</h2></div><span id="cartCount" class="count">0 items</span></div>
+      <div id="cartItems" class="cart-items"><p class="empty">Your cart is empty. Add something tasty!</p></div>
+      <div class="cart-total"><span>Total</span><strong id="total">₹0</strong></div>
+      <button id="orderBtn" class="order-btn" disabled>Place order <span>→</span></button>
+      <p class="small-note">Demo project: orders are stored on this device only.</p>
+    </section>
+  </main>
+
+  <footer>Made for campus life <span>•</span> Campus Canteen PWA</footer>
+  <div id="toast" role="status" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
